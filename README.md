@@ -1,6 +1,6 @@
 # Tool that makes trolling easier
 
-Both for Windows and Linux, can be modified easily to your needs or used as a base to your own project
+Both for Windows and Linux (Ported by AI), can be modified easily to your needs or used as a base to your own project
 
 ## Showcase
 
