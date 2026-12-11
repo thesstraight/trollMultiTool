@@ -1,10 +1,10 @@
 # Tool that makes trolling easier
 
-You can use this to learn or as your own multitools base
+Both for Windows and Linux, can be modified easily to your needs or used as a base to your own project
 
 ## Showcase
 
-![showcaseimg]()
+None
 
 ## Features
 
@@ -16,8 +16,6 @@ You can use this to learn or as your own multitools base
 6. List of temp mail websites
 7. Invite checker
 8. User checker
-
-## Installation
 
 ## The end
 Hope u have tried it and enjoyed it if so leave a star!
